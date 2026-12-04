@@ -1,0 +1,44 @@
+{
+  "name": "orange-firefox-theme",
+  "displayName": "Orange Firefox Theme",
+  "description": "Dark theme inspired by Firefox's black, orange and blue palette, derived from Vesper. Styles Jupyter notebook cells too.",
+  "version": "1.0.0",
+  "publisher": "cosminius",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Cosminius/orange-firefox-theme.git"
+  },
+  "homepage": "https://github.com/Cosminius/orange-firefox-theme#readme",
+  "bugs": {
+    "url": "https://github.com/Cosminius/orange-firefox-theme/issues"
+  },
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#1C1B22",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "orange",
+    "firefox",
+    "vesper",
+    "notebook"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Orange Firefox Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/orange-firefox-theme.json"
+      }
+    ]
+  }
+}
