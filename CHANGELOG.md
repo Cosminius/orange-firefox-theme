@@ -2,7 +2,7 @@
 
 ## 1.0.2
 
-- Bracket pairs stay neutral gray (`#A0A0A0`), no colored levels; bracket match uses a gray border.
+- Brackets and braces in the same reddish orange as keywords (`#FF5C3A`), single color for all levels.
 
 ## 1.0.1
 
