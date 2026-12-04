@@ -2,7 +2,7 @@
   "name": "orange-firefox-theme",
   "displayName": "Orange Firefox Theme",
   "description": "Dark theme inspired by Firefox's black, orange and blue palette, derived from Vesper. Styles Jupyter notebook cells too.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "cosminius",
   "license": "MIT",
   "repository": {
