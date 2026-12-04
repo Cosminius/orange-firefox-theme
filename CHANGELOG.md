@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Bracket pairs in cool colors (white, blue, teal, violet, pink) instead of orange.
+
 ## 1.0.1
 
 - Bracket pair colors, bracket match and word highlight in the theme palette.
