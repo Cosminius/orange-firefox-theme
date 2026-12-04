@@ -2,7 +2,7 @@
 
 ## 1.0.2
 
-- Bracket pairs in cool colors (white, blue, teal, violet, pink) instead of orange.
+- Bracket pairs stay neutral gray (`#A0A0A0`), no colored levels; bracket match uses a gray border.
 
 ## 1.0.1
 
