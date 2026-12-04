@@ -8,6 +8,7 @@
 - Find match highlights in orange.
 - Lighter comments for better contrast.
 - Markdown headings colored per level.
+- Keywords in a redder orange (`#FF5C3A`), function names in a stronger orange (`#FF9F3D`).
 
 ## 1.0.0
 
