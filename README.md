@@ -9,7 +9,7 @@ A dark theme in Firefox black, orange and blue, derived from [Vesper](https://gi
 | Classes and types | `#FFE27A` |
 | Numbers and constants | `#2F9BFF` |
 | Strings | `#4FD6C1` |
-| Attributes | `#A58CFF` |
+| Attributes | `#9AD88B` |
 | Variables and parameters | `#D7D7DB` |
 
 ## Install
